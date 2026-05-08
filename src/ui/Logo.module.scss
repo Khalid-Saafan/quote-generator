@@ -1,0 +1,23 @@
+.logo {
+  display: none;
+  @include respond-to("desktop") {
+    display: flex;
+  }
+  flex-direction: column;
+  gap: 0.3rem;
+
+  h2 {
+    font-family: $font-family-heading;
+    font-size: 2rem;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 2.8rem;
+  }
+
+  p {
+    font-size: 1.1rem;
+    line-height: 1.65rem;
+    letter-spacing: 2.2px;
+    color: $box-shadow-color;
+  }
+}

@@ -1,0 +1,85 @@
+@keyframes slideInOut {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 0rem);
+  }
+
+  40% {
+    opacity: 1;
+    transform: translate(-50%, 7rem);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, 7rem);
+  }
+  60% {
+    opacity: 1;
+    transform: translate(-50%, 7rem);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-50%, 0rem);
+  }
+}
+
+.tooltip {
+  z-index: 9999;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.6rem;
+  box-shadow: 0 -0.8rem 3.2rem 0 rgba($box-shadow-color, 0.06);
+  font-size: 1.2rem;
+  padding: 1.2rem 2.4rem;
+
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: all 0.5s;
+  @include respond-to("desktop") {
+    min-width: 9rem;
+    min-height: 3rem;
+    border-radius: 0.5rem;
+    white-space: nowrap;
+    pointer-events: none;
+
+    font-size: 1.3rem;
+    box-shadow: 0 -0.8rem 3.2rem 0 rgba($box-shadow-color, 0.1);
+
+    padding: 0.2rem 0.4rem;
+
+    align-self: flex-start;
+    top: 100%;
+    left: 0;
+    transform: translate(4rem, -2rem);
+    opacity: 1;
+  }
+
+  &-success {
+    svg {
+      fill: green;
+    }
+
+    span {
+      color: green;
+    }
+  }
+
+  &-error {
+    svg {
+      fill: red;
+      color: white;
+    }
+
+    span {
+      color: red;
+    }
+  }
+
+  &-animation {
+    animation: slideInOut 3s forwards ease-in-out;
+  }
+}

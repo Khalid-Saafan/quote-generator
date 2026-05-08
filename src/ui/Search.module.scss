@@ -1,0 +1,43 @@
+.search {
+  display: none;
+
+  @include respond-to("desktop") {
+    display: block;
+  }
+
+  &__row {
+    display: flex;
+    align-items: center;
+
+    position: relative;
+
+    input {
+      letter-spacing: 0;
+
+      padding: 0.8rem 2.4rem 0.9rem 2.4rem;
+
+      background-color: #eff3ff;
+
+      border: none;
+      border-radius: 100rem;
+
+      &::-webkit-search-decoration,
+      &::-webkit-search-cancel-button,
+      &::-webkit-search-results-button,
+      &::-webkit-search-results-decoration {
+        display: none;
+        -webkit-appearance: none;
+      }
+    }
+  }
+
+  &__icon {
+    position: absolute;
+
+    right: 1.44rem;
+  }
+  svg {
+    width: 1rem;
+    height: 1rem;
+  }
+}

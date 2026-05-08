@@ -1,0 +1,10 @@
+.settings {
+  svg {
+    width: 2rem;
+    height: 2rem;
+
+    &:hover {
+      color: $color-text-primary-700;
+    }
+  }
+}

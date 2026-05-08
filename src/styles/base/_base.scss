@@ -1,0 +1,9 @@
+@use "../abstracts/variables" as *;
+
+body {
+  font-family: $font-family-body-label;
+  font-size: 1.4rem;
+  font-weight: 400;
+  background-color: #f8f9ff;
+  position: relative;
+}

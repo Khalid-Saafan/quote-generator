@@ -1,0 +1,17 @@
+.quoteCard {
+  padding: 4.4rem;
+  border-radius: 0.8rem;
+
+  background-color: $bg-color-white;
+
+  margin-top: 6.3rem;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 2rem;
+
+  @include respond-to("desktop") {
+    position: relative;
+  }
+}

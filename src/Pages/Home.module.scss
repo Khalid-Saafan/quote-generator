@@ -1,0 +1,39 @@
+.home {
+  padding: 0 2.4rem;
+  &__overlay-top,
+  &__overlay-bottom {
+    display: inline-block;
+
+    width: 25.6rem;
+    height: 25.6rem;
+    border-radius: 50%;
+
+    position: absolute;
+
+    z-index: 1;
+
+    @include respond-to("desktop") {
+      display: none;
+    }
+  }
+
+  &__overlay-top {
+    background-color: rgba(191, 213, 255, 0.2);
+    filter: blur(8rem);
+    left: -4.8rem;
+    top: -9.6rem;
+
+    z-index: -1;
+  }
+
+  &__overlay-bottom {
+    background-color: rgba(#cae6ff, 0.3);
+    filter: blur(10rem);
+    width: 32rem;
+    height: 32rem;
+
+    right: 0rem;
+    top: 37.856rem;
+    z-index: -1;
+  }
+}

@@ -1,0 +1,33 @@
+$breakpoints: (
+  "tablet": 768px,
+  "desktop": 1024px,
+  "large": 1440px,
+);
+
+$color-text-primary-800: #1c2730;
+$color-text-primary-700: #2b3b47;
+$color-text-primary-600: #394e5f;
+$color-text-primary-500: #476277;
+$color-text-primary-400: #6c8192;
+$color-text-primary-300: #91a1ad;
+$color-text-primary-200: #b5c0c9;
+
+$background-color: #f8f9ff;
+$bg-color-white: #ffffff;
+$box-shadow-color: #03335f;
+
+$color-text-white: #fff;
+
+$color-icon: #576066;
+
+$color-text-author-desktop: rgba(#3d618f, 0.7);
+$color-text-desc-desktop: #03335f;
+$color-text-desc-mobile: #3d618f;
+
+$tag-bg-color: #dde9ff;
+$tag-bg-color-hover: #bfd5ff;
+$tag-icon-color: #03335f;
+$tag-icon-color-hover: #334a6c;
+
+$font-family-heading: "Newsreader", serif;
+$font-family-body-label: "Manrope", sans-serif;

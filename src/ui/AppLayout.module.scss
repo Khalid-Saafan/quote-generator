@@ -1,0 +1,20 @@
+.applayout {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto 1fr auto;
+  position: relative;
+
+  main {
+    // overflow-x: hidden;
+  }
+
+  @include respond-to("desktop") {
+    grid-template-columns: 25.6rem 1fr;
+    grid-template-rows: auto;
+
+    main {
+      grid-column: 2 / -1;
+      grid-row: 2 / 3;
+    }
+  }
+}

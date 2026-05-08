@@ -1,0 +1,17 @@
+.notifications {
+  display: none;
+
+  @include respond-to("tablet") {
+    display: block;
+  }
+
+  svg {
+    width: 2rem;
+    height: 2rem;
+
+    &:hover {
+      // color: $color-text-primary-700;
+      fill: $color-text-primary-700;
+    }
+  }
+}
